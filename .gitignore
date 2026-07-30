@@ -1,0 +1,13 @@
+*.tar.gz
+*.zip
+*.tgz
+*.rar
+
+catboost_info/
+**/catboost_info/
+
+venv/
+.venv/
+env/
+
+.DS_Store
